@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Database
+backend/data/*.db
+backend/data/*.json
+!backend/data/seed-data.json
+
+# Uploads
+backend/uploads/
+!backend/uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Documentation (except main README.md)
+AI_INTEGRATION_SUMMARY.md
+AI_QUICKSTART.md
+CHECKLIST.md
+DEVPOST_SUBMISSION.md
+GETTING_STARTED.md
+HUGGINGFACE_SETUP.md
+INSTALLATION.md
+PRESENTATION_CONCISE.md
+PRESENTATION_SLIDES.md
+PROJECT_SUMMARY.md
+QUICKSTART.md
+README_AI.md
+SETUP_ISSUE.md
+STRUCTURE.md
+UI_IMPROVEMENTS.md
+
+# PowerShell scripts
+*.ps1
+start-servers.ps1
+check.ps1
+start.ps1
+
+# Presentation files
+*.pptx
+*.docx
+~$*.docx
+
+# Text files
+UIStyle.txt
